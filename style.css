@@ -55,3 +55,21 @@ small{display:block;margin:22px 0 9px;font-size:11px}
 .resume small{margin:8px 0}
 @media(max-width:690px){.intro p{font-size:clamp(17px,5.1vw,22px);text-wrap:wrap}.intro span:last-of-type{display:block;height:0;overflow:hidden}}
 @media print{.resume h2{margin-top:16px}.resume p{margin:8px 0}.resume ul{margin-bottom:12px}}
+
+.twin{align-items:center;margin-bottom:50px}
+.twin small{margin-top:0}
+.twin .shot{aspect-ratio:64/35}
+.resume p,.resume li{font:16px/1.55 Arial,sans-serif;color:#303830}
+.resume p{margin:10px 0 16px}
+.resume h3{margin-top:26px;line-height:1.2;letter-spacing:-.025em}
+.resume h2+h3{margin-top:0}
+.resume strong{color:#182e24}
+.resume h3:target{scroll-margin-top:32px;color:var(--green)}
+@media(max-width:690px){.twin{gap:22px}}
+@media print{
+ .resume p,.resume li,.resume a{font:10pt/1.32 Arial,sans-serif}
+ .resume h2,.resume h3,.resume p:has(strong),.resume h3+p{break-after:avoid}
+ .resume li,.resume p{break-inside:avoid;margin:4pt 0}
+ .resume h3{margin-top:10pt;font-size:14pt}
+ .resume ul{margin:5pt 0}
+}

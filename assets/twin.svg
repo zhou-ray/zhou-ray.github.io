@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="Arial,sans-serif" fill="#25372f">
+<rect width="640" height="350" fill="white"/>
+<text x="28" y="43" font-size="24" font-weight="bold">Behavior vs. internal activations</text>
+<text x="28" y="74" font-size="18">Spearman correlation across two question splits</text>
+<text x="28" y="128" font-size="19">Activation steering</text>
+<rect x="212" y="104" width="310.5" height="15" fill="#16543e"/><text x="531.5" y="118" font-size="17">0.69</text>
+<rect x="212" y="123" width="328.5" height="15" fill="#82b6a3"/><text x="549.5" y="137" font-size="17">0.73</text>
+<text x="28" y="189" font-size="19">GAAS</text>
+<rect x="212" y="165" width="139.5" height="15" fill="#16543e"/><text x="360.5" y="179" font-size="17">0.31</text>
+<rect x="212" y="184" width="135.0" height="15" fill="#82b6a3"/><text x="356.0" y="198" font-size="17">0.30</text>
+<text x="28" y="250" font-size="19">LoRA</text>
+<rect x="212" y="226" width="4.5" height="15" fill="#16543e"/><text x="225.5" y="240" font-size="17">0.01</text>
+<rect x="212" y="245" width="54.0" height="15" fill="#82b6a3"/><text x="275.0" y="259" font-size="17">0.12</text>
+<text x="28" y="311" font-size="19">Weight steering</text>
+<rect x="212" y="287" width="4.5" height="15" fill="#16543e"/><text x="225.5" y="301" font-size="17">0.01</text>
+<rect x="212" y="306" width="22.5" height="15" fill="#82b6a3"/><text x="243.5" y="320" font-size="17">0.05</text>
+</svg>

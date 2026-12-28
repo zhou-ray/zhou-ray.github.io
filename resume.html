@@ -1,13 +1,76 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ray Zhou — Résumé</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
 <body class="resume"><header><a href="./">← Portfolio</a><a href="mailto:ray.zhou@columbia.edu">Contact</a></header>
-<main><h1>Ray Zhou</h1>
-<p>New York, NY · <a href="mailto:ray.zhou@columbia.edu">ray.zhou@columbia.edu</a> · <a href="https://github.com/zhou-ray">github.com/zhou-ray</a></p>
+<main>
+<h1>Ray Zhou</h1>
+<p>M.S. Artificial Intelligence, Columbia University | Research Engineer | New York, NY</p>
+<p><a href="https://github.com/zhou-ray">GitHub</a> · <a href="https://www.linkedin.com/in/zhou-ray">LinkedIn</a> · <a href="mailto:ray.zhou@columbia.edu">ray.zhou@columbia.edu</a></p>
 <h2>Education</h2>
-<h3>Columbia University</h3><p>MS in Artificial Intelligence, AI and Advanced Computing · Expected December 2027</p>
-<h3>Vanderbilt University</h3><p>BE in Computer Engineering and Mathematics · May 2021</p>
-<h2>Experience</h2><h3>Research Engineer · Radiance Technologies</h3><small>March 2021 – March 2023</small>
-<ul><li>Built automated Python, PySpark and SQL pipelines for over two million aerospace time-series records.</li><li>Cut pipeline runtime by 30% through workflow optimization and library integration.</li><li>Built Tableau dashboards for weekly reporting and presented findings to stakeholders.</li></ul>
-<h3>Machine Learning Intern · Radiance Technologies</h3><small>June 2020 – March 2021</small><p>Built and tuned a convolutional neural network for image classification in TensorFlow.</p><h2>Selected projects</h2>
-<h3>NYC Subway Demand Forecasting</h3><p>Forecast hourly station entries across 424 complexes with XGBoost. Automated ingestion, evaluation and publication of rolling 90-day forecasts with GitHub Actions. <a href="https://github.com/zhou-ray/mta-congestion">Source ↗</a></p>
-<h3>Voter turnout modeling</h3><p>Compared logistic regression models under survey cost constraints using exhaustive predictor selection and held-out evaluation. <a href="https://github.com/zhou-ray/ces-turnout-modeling">Source ↗</a></p>
+<p><strong>Columbia University</strong><br>M.S. in Artificial Intelligence — Advanced Computing<br>Expected December 2027</p>
+<p>Relevant Coursework: Machine Learning, Natural Language Processing, Data-Driven Decision Modeling, AI for Operations Research &amp; Financial Engineering</p>
+<p><strong>Vanderbilt University</strong><br>B.Eng. in Computer Engineering and Mathematics<br>August 2017 – May 2021 | GPA: 3.6/4.0</p>
+<h2>Professional Experience</h2>
+<h3>Radiance Technologies</h3>
+<p><strong>Research Engineer</strong> | March 2021 – March 2023</p>
+<ul>
+<li>Independently designed and maintained Python, PySpark, and SQL data pipelines processing 2M+ satellite telemetry records in support of aerospace research.</li>
+<li>Identified opportunities to automate manual scientific workflows, eliminating an estimated 1–2 hours of daily Excel tabulation and streamlining cross-tool data processing.</li>
+<li>Collaborated with PhD physicists and aerospace specialists to translate research requirements into software solutions.</li>
+<li>Integrated legacy scientific applications and developed reusable graphical and command-line interfaces for parameter-driven computational workflows.</li>
+<li>Validated scientific computations and automated data transformations against established control datasets.</li>
+<li>Authored comprehensive technical documentation, user manuals, and handoff packages for internal researchers and external deliverables.</li>
+<li>Presented technical deliverables and software demonstrations directly to clients in monthly meetings.</li>
+</ul>
+<p><strong>Machine Learning Intern</strong> | June 2020 – March 2021</p>
+<ul>
+<li>Developed a proof-of-concept TensorFlow convolutional neural network for aircraft and airborne object classification, achieving 85% accuracy.</li>
+<li>Performed image preprocessing, model training, hyperparameter tuning, and experimental evaluation under the guidance of a senior researcher.</li>
+</ul>
+<h2>Selected Projects</h2>
+<h3>NYC Subway Demand Forecasting</h3>
+<p><a href="https://github.com/zhou-ray/mta-congestion">GitHub Repository</a> · <a href="https://zhou-ray.github.io/mta-congestion/">Live Demo</a></p>
+<p>Built and deployed an end-to-end demand forecasting system to identify quieter travel periods across 424 NYC subway station complexes.</p>
+<ul>
+<li>Engineered incremental ETL pipelines processing 99.3M ridership records across 428 source IDs (including tram and Staten Island Railway records) using Polars, DuckDB, and partitioned Parquet.</li>
+<li>Implemented timestamp watermarks, atomic partition replacement, and data validation, reconciling a 1.64M-record historical discrepancy and reducing storage requirements by 92.6%.</li>
+<li>Developed a 40-feature XGBoost classifier for station-demand forecasting, achieving 0.971 ROC-AUC across 6.94M retrospective observations.</li>
+<li>Evaluated 25 statistical forecasting configurations across 8.65M walk-forward predictions, reducing Brier score by 6.3% through a rolling 52-week forecasting model.</li>
+<li>Investigated tradeoffs between predictive accuracy, operational data availability, computational efficiency, and downstream recommendation quality.</li>
+<li>Automated 90-day forecast generation, testing, and deployment through GitHub Actions, implementing 57 tests and reducing workflow runtime from 26 minutes to 54 seconds through persistent caching.</li>
+</ul>
+<p><strong>Technologies:</strong> Python, SQL, Polars, DuckDB, Parquet, XGBoost, scikit-learn, JavaScript, GitHub Actions, GitHub Pages</p>
+<h3 id="twin">Twin Telepathy — LLM Personalization &amp; Interpretability</h3>
+<p><a href="https://github.com/ericccarlson0/twin-telepathy">GitHub Repository</a></p>
+<p>Collaborative NLP research investigating whether author-specific behavioral differences in personalized language models correspond to changes in their internal representations.</p>
+<ul>
+<li>Sourced and processed 50 memoirs across four document formats, producing 14,899 paragraph-preserving chunks totaling 6.35M tokens.</li>
+<li>Developed a standalone PyTorch and PEFT personalization pipeline, training 50 independent Qwen3-4B LoRA adapters.</li>
+<li>Engineered reusable workflows for adapter training, serialization, loading, inference, and evaluation.</li>
+<li>Designed a blinded LLM-as-judge framework for behavioral trait discovery and baseline-relative scoring across 7,800 personalized responses.</li>
+<li>Investigated parameter-efficient fine-tuning configurations, finding comparable held-out likelihood improvements between rank-8 and rank-16 adapters in a five-author pilot.</li>
+<li>Reduced repetitive responses from 12.3% to 1.0% through matched decoding experiments across three personalization methods.</li>
+<li>Contributed to a four-method interpretability study in which activation steering achieved Spearman correlations of 0.69 and 0.73 between behavioral and internal activation distances across two question splits.</li>
+</ul>
+<p><strong>Technologies:</strong> Python, PyTorch, Hugging Face Transformers, PEFT, LoRA, GCP, NLP, Model Interpretability</p>
+<h3>Cost-Constrained Voter Turnout Prediction</h3>
+<p><a href="https://github.com/zhou-ray/ces-turnout-modeling">GitHub Repository</a></p>
+<p>Developed a predictive modeling and optimization framework to identify cost-effective voter turnout predictors using the 2024 Cooperative Election Study.</p>
+<ul>
+<li>Analyzed 32,173 survey respondents matched to validated voter records, comparing intention-only, pooled, and intention-specific logistic regression models.</li>
+<li>Reduced held-out log loss by 5.3% relative to stated voting intention alone.</li>
+<li>Implemented exhaustive budget-constrained optimization across 58,651 predictor combinations, retaining 91.1% of predictive gains with 30% fewer optional predictors under equal acquisition costs.</li>
+<li>Selected pooled regression for comparable validation performance with 64% fewer estimated parameters.</li>
+<li>Assessed model robustness and decision stability through nested cross-validation, 42 acquisition-cost scenarios, survey weighting, and 10,000 paired bootstrap simulations.</li>
+<li>Developed a reproducible Python pipeline featuring parallel processing, checkpoint recovery, automated result verification, and technical visualizations.</li>
+</ul>
+<p><strong>Technologies:</strong> Python, pandas, NumPy, statsmodels, scikit-learn, Matplotlib, Statistical Modeling, Constrained Optimization</p>
+<h3>Car Sales Data Visualization</h3>
+<p><a href="https://github.com/zhou-ray/CarSales">GitHub Repository</a> · <a href="https://public.tableau.com/app/profile/ray.zhou/viz/Dashboard_17223101728570/Dashboard1">Live Demo</a></p>
+<p>Developed a scalable ETL pipeline and interactive dashboard for exploring trends across 500K+ car-sale records.</p>
+<p><strong>Technologies:</strong> Python, PySpark, MySQL, AWS, Tableau</p>
+<h2>Technical Skills</h2>
+<p><strong>Programming:</strong> Python, SQL, R, C++, Java, MATLAB, JavaScript</p>
+<p><strong>Machine Learning &amp; AI:</strong> PyTorch, Hugging Face Transformers, PEFT/LoRA, TensorFlow, XGBoost, scikit-learn, NLP, Model Interpretability</p>
+<p><strong>Statistics &amp; Optimization:</strong> Statistical Modeling, Maximum Likelihood Estimation, Constrained Optimization, Forecasting, Experimental Design, Cross-Validation, Bootstrapping</p>
+<p><strong>Data Engineering:</strong> PySpark, pandas, Polars, NumPy, DuckDB, MySQL, Parquet, ETL, REST APIs</p>
+<p><strong>Cloud &amp; Software Engineering:</strong> AWS, GCP, Git, GitHub Actions, CI/CD, Automated Testing, GitHub Pages</p>
 </main></body></html>
