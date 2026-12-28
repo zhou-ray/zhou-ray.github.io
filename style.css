@@ -73,3 +73,22 @@ small{display:block;margin:22px 0 9px;font-size:11px}
  .resume h3{margin-top:10pt;font-size:14pt}
  .resume ul{margin:5pt 0}
 }
+
+/* Personal homepage */
+.personal p{max-width:43ch;text-wrap:pretty}
+.columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw}
+.columns h2{margin-bottom:24px}
+.columns h3{font:normal clamp(26px,2.3vw,34px)/1.1 Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+.columns h3 a{font:inherit;color:inherit}
+.columns p{font-size:18px;margin:12px 0 20px}
+.columns small{margin:0 0 12px;font-size:10px}
+.columns article+article{border-top:var(--line);padding-top:22px}
+.columns .shot,.frame{margin-bottom:22px}
+.frame{background:#ebeee6;aspect-ratio:1.51;display:grid;place-items:center;position:relative}
+.frame:before,.frame:after{content:'';position:absolute;inset:10%;border:1px solid #698171;clip-path:polygon(0 0,12% 0,12% 20%,0 20%,0 80%,12% 80%,12% 100%,0 100%)}
+.frame:after{transform:rotate(180deg)}
+.frame i{width:18px;height:18px;background:linear-gradient(#698171,#698171) center/1px 100% no-repeat,linear-gradient(#698171,#698171) center/100% 1px no-repeat}
+.work-title{margin:55px 0}
+nav [aria-current]{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:800px){.columns{grid-template-columns:1fr;gap:0}.columns section{max-width:620px;width:100%;margin:auto}.personal p{max-width:39ch}.mast nav{gap:16px}}
+@media(max-width:530px){.mast{align-items:start;flex-direction:column;gap:20px;padding:18px 0}.mast nav{width:100%;justify-content:space-between;flex-wrap:wrap;gap:12px 6px}.mast nav a{font-size:clamp(11px,3.25vw,14px);padding:6px 0}}

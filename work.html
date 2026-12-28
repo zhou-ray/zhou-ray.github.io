@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work — Ray Zhou</title>
+<meta name="description" content="Ray Zhou’s portfolio of data science and engineering projects, from hourly NYC subway forecasts to voter turnout models.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Work — Ray Zhou">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rayzhou.me/work.html">
+<meta property="og:description" content="Explore forecasts for 424 NYC subway complexes, voter turnout models and interactive dashboards.">
+<meta property="og:image" content="https://rayzhou.me/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a class="logo" href="./" aria-label="Ray Zhou home">RZ</a>
+<nav aria-label="Main"><a href="work.html" aria-current="page">Work</a><a href="./#writing">Writing</a><a href="./#photography">Photography</a><a href="./#about">About</a><a class="out" href="resume.html">Résumé</a></nav></header>
+<main id="main">
+<h1 class="work-title">Work</h1>
+<section id="work">
+<h2>Featured project</h2>
+<article class="feature">
+<a class="shot" href="https://rayzhou.me/mta-congestion/dashboard/"><img src="assets/subway.webp" alt="Explore the NYC subway dashboard with a station map and hourly demand curve" width="1800" height="1191"></a>
+<div><h3>NYC Subway Demand Forecasting</h3>
+<p>How many people will enter each station next Monday at 8 a.m.? This dashboard forecasts hourly entries across 424 subway station complexes for the next 90 days.</p>
+<ul><li>XGBoost adjusts a rolling average and the dashboard shows prediction intervals.</li>
+<li>GitHub Actions refreshes MTA data, runs inference, scores past forecasts and deploys the dashboard.</li></ul>
+<a class="button out" href="https://rayzhou.me/mta-congestion/dashboard/">Open dashboard</a>
+<div class="links"><a href="https://github.com/zhou-ray/mta-congestion/blob/main/results/network/README.md">Technical guide</a><a href="https://github.com/zhou-ray/mta-congestion">Code</a><a href="https://github.com/zhou-ray/mta-congestion/releases">Model &amp; archives</a></div>
+</div></article>
+</section>
+<section>
+<h2>Selected projects</h2>
+<article class="grid twin" id="twin-telepathy">
+<a class="shot" href="https://github.com/ericccarlson0/twin-telepathy"><img loading="lazy" src="assets/twin.svg" alt="Cross-question Spearman correlations for activation steering (0.69 and 0.73), GAAS (0.31 and 0.30), LoRA (0.01 and 0.12) and weight steering (0.01 and 0.05)"></a>
+<div><small>PyTorch / LoRA / NLP</small>
+<h3>Twin Telepathy</h3>
+<p>When a language model writes like different authors, do its internal activations change in similar ways? I trained 50 author-specific LoRA adapters and designed a blind evaluation of 7,800 responses.</p>
+<p>Our team compared four methods. Activation steering showed the strongest link between differences in writing behavior and differences in model activations.</p>
+<div class="links"><a href="https://github.com/ericccarlson0/twin-telepathy">Team repository</a><a href="resume.html#twin">My contributions</a></div></div>
+</article>
+<div class="grid">
+<!-- Duplicate an article to add a project. Store its optimized preview in assets/. -->
+<article>
+<a class="shot" href="https://github.com/zhou-ray/ces-turnout-modeling"><img loading="lazy" src="assets/turnout.webp" alt="Turnout model log loss and marginal gain by survey budget"></a>
+<small>Python / Logistic regression</small>
+<h3>Predicting voter turnout</h3>
+<p>How much is another survey question worth? On held-out 2024 election survey data, seven predictor groups delivered 91% of the log-loss improvement of ten over voting intention alone.</p>
+<div class="links"><a href="https://github.com/zhou-ray/ces-turnout-modeling/blob/main/RESULTS.md">Results</a><a href="https://github.com/zhou-ray/ces-turnout-modeling">Code</a></div>
+</article>
+<article>
+<a class="shot" href="https://record-cabinet-livid.vercel.app/?demo=1"><img loading="lazy" src="assets/cabinet.webp" alt="Browse the demo album collection in Record Cabinet"></a>
+<small>TypeScript / Next.js / IndexedDB</small>
+<h3>Record Cabinet</h3>
+<p>A music library for browsing albums by sleeve. IndexedDB saves collections and import progress locally, so a Spotify interruption won’t erase saved records.</p>
+<div class="links"><a href="https://record-cabinet-livid.vercel.app/?demo=1">Try demo</a><a href="https://github.com/zhou-ray/record-cabinet">Code</a></div>
+</article>
+<article>
+<a class="shot" href="https://public.tableau.com/app/profile/ray.zhou/viz/Dashboard_17223101728570/Dashboard1"><img loading="lazy" src="assets/cars.webp" alt="Car sales map, volume by make and price charts"></a>
+<small>Tableau / Exploratory analysis</small>
+<h3>Car sales</h3>
+<p>Compare selling prices across vehicle makes and condition ratings. Filter by mileage and sale date to see how the mix of vehicles changes.</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/ray.zhou/viz/Dashboard_17223101728570/Dashboard1">Dashboard</a><a href="https://github.com/zhou-ray/CarSales">Repository</a></div>
+</article>
+<article>
+<a class="shot" href="https://public.tableau.com/app/profile/ray.zhou/viz/salesandrevenue_17456048121610/SalesandRevenue"><img loading="lazy" src="assets/sales.webp" alt="Sales and revenue dashboard for the Superstore sample dataset"></a>
+<small>Tableau / Retail analytics</small>
+<h3>Sales &amp; revenue</h3>
+<p>Explore the fictional Superstore’s sales, profit and order volume. Compare regions and product categories to see where revenue growth translates into profit.</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/ray.zhou/viz/salesandrevenue_17456048121610/SalesandRevenue">Dashboard</a><a href="https://github.com/zhou-ray/sales_and_revenue_dashboard">Repository</a></div>
+</article>
+</div></section>
+</main><footer>Ray Zhou<a href="#top">Back to top ↑</a></footer>
+</body></html>
