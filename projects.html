@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Ray Zhou</title>
+<meta name="description" content="Ray Zhou’s portfolio of data science and engineering projects, from hourly NYC subway forecasts to voter turnout models.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Projects — Ray Zhou">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rayzhou.me/projects.html">
+<meta property="og:description" content="Explore forecasts for 424 NYC subway complexes, voter turnout models and interactive dashboards.">
+<meta property="og:image" content="https://rayzhou.me/assets/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a class="logo" href="./" aria-label="Ray Zhou home">RZ</a>
+<nav aria-label="Main"><a href="projects.html" aria-current="page">Projects</a><a href="photography.html">Photography</a><a href="about.html">About</a></nav></header>
+<main id="main" class="portfolio">
+<div class="work-heading">
+<h1 class="work-title">Projects</h1>
+<a class="out" href="resume.html">Résumé</a>
+</div>
+<section class="project-intro" id="about" aria-label="Professional background">
+<p>I’m a master’s student in artificial intelligence at Columbia University. I enjoy exploring problems that come up in everyday life and finding ways to apply what I’ve learned.</p>
+<p class="availability">I’m looking for internships in applied AI, machine learning, data science, or data engineering.</p>
+</section>
+<section id="subway">
+<h2>Python / DuckDB / XGBoost / GitHub Actions</h2>
+<article class="feature">
+<a class="shot" href="https://rayzhou.me/mta-congestion/dashboard/"><img src="assets/subway.webp" alt="Explore the NYC subway dashboard with a station map and hourly demand curve" width="1800" height="1191"></a>
+<div><h3>NYC Subway Demand Forecasting</h3>
+<p>How many people will enter each station next Monday at 8 a.m.? This dashboard forecasts hourly entries across 424 subway station complexes for the next 90 days.</p>
+<ul><li>XGBoost adjusts a rolling average. Prediction intervals show the range of likely entry counts.</li>
+<li>GitHub Actions refreshes MTA data, runs inference, scores past forecasts and deploys the dashboard.</li></ul>
+<a class="button out" href="https://rayzhou.me/mta-congestion/dashboard/">Open dashboard</a>
+<div class="links"><a href="https://github.com/zhou-ray/mta-congestion/blob/main/results/network/README.md">Technical guide</a><a href="https://github.com/zhou-ray/mta-congestion">Code</a><a href="https://github.com/zhou-ray/mta-congestion/releases">Model &amp; archives</a></div>
+</div></article>
+</section>
+<section id="twin-telepathy">
+<h2>PyTorch / LoRA / NLP</h2>
+<article class="grid twin">
+<a class="shot" href="https://github.com/ericccarlson0/twin-telepathy"><img loading="lazy" src="assets/twin.svg" alt="Cross-question Spearman correlations for activation steering (0.69 and 0.73), GAAS (0.31 and 0.30), LoRA (0.01 and 0.12) and weight steering (0.01 and 0.05)"></a>
+<div>
+<h3>Twin Telepathy</h3>
+<p>When a language model writes like different authors, do its internal activations change in similar ways? I trained 50 author-specific LoRA adapters and designed a blind evaluation of 7,800 responses.</p>
+<p>Our team compared four methods. Activation steering showed the strongest link between differences in writing behavior and differences in model activations.</p>
+<div class="links"><a href="https://github.com/ericccarlson0/twin-telepathy">Team repository</a><a href="resume.html#twin">My contributions</a></div></div>
+</article>
+<div class="grid projects">
+<!-- Duplicate an article to add a project. Store its optimized preview in assets/. -->
+<article>
+<a class="shot" href="https://github.com/zhou-ray/ces-turnout-modeling"><img loading="lazy" src="assets/turnout.webp" alt="Turnout model log loss and marginal gain by survey budget"></a>
+<small>Python / Logistic regression</small>
+<h3>Predicting voter turnout</h3>
+<p>How much is another survey question worth? On held-out data from the 2024 Cooperative Election Study, seven groups of questions captured 91% of the improvement in log loss that ten groups offered over voting intention alone.</p>
+<div class="links"><a href="https://github.com/zhou-ray/ces-turnout-modeling/blob/main/RESULTS.md">Results</a><a href="https://github.com/zhou-ray/ces-turnout-modeling">Code</a></div>
+</article>
+<article>
+<a class="shot" href="https://record-cabinet-livid.vercel.app/?demo=1"><img loading="lazy" src="assets/cabinet.webp" alt="Browse the demo album collection in Record Cabinet"></a>
+<small>TypeScript / Next.js / IndexedDB</small>
+<h3>Record Cabinet</h3>
+<p>What if browsing a digital library felt like flipping through records? Record Cabinet lets you browse albums by sleeve. IndexedDB saves collections and import progress locally, so a Spotify interruption won’t erase saved records.</p>
+<div class="links"><a href="https://record-cabinet-livid.vercel.app/?demo=1">Try demo</a><a href="https://github.com/zhou-ray/record-cabinet">Code</a></div>
+</article>
+<article>
+<a class="shot" href="https://public.tableau.com/app/profile/ray.zhou/viz/Dashboard_17223101728570/Dashboard1"><img loading="lazy" src="assets/cars.webp" alt="Car sales map, volume by make and price charts"></a>
+<small>PySpark / MySQL / Tableau</small>
+<h3>Car sales</h3>
+<p>How does a car’s condition affect its sale price? Compare prices across makes and condition ratings, then narrow the results by mileage and sale date.</p>
+<div class="links"><a href="https://public.tableau.com/app/profile/ray.zhou/viz/Dashboard_17223101728570/Dashboard1">Dashboard</a><a href="https://github.com/zhou-ray/CarSales">Repository</a></div>
+</article>
+
+</div></section>
+</main><footer id="contact"><div>Ray Zhou<a href="mailto:hello@rayzhou.me" aria-label="Email Ray Zhou at hello@rayzhou.me">Email</a><a href="https://github.com/zhou-ray">GitHub</a><a href="https://www.linkedin.com/in/zhou-ray">LinkedIn</a></div><a href="#top">Back to top ↑</a></footer>
+</body></html>

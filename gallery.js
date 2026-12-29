@@ -38,3 +38,5 @@ image.ontouchend = event => {
   }
   start = null;
 };
+image.addEventListener('load', () => image.classList.add('reveal'));
+image.addEventListener('animationend', () => image.classList.remove('reveal'));

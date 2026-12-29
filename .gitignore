@@ -1,0 +1,3 @@
+# Excluded gravel road frame and local macOS metadata
+/assets/kansai/kansai2-*.jpg
+.DS_Store
