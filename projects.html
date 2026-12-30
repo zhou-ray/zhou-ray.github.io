@@ -33,10 +33,10 @@
 <a class="shot" href="https://rayzhou.me/mta-congestion/dashboard/"><img src="assets/subway.webp" alt="Explore the NYC subway dashboard with a station map and hourly demand curve" width="1800" height="1191"></a>
 <div><h3>NYC Subway Demand Forecasting</h3>
 <p>How many people will enter each station next Monday at 8 a.m.? This dashboard forecasts hourly entries across 424 subway station complexes for the next 90 days.</p>
-<ul><li>XGBoost adjusts a rolling average. Prediction intervals show the range of likely entry counts.</li>
-<li>GitHub Actions refreshes MTA data, runs inference, scores past forecasts and deploys the dashboard.</li></ul>
+<ul><li>I used Python and DuckDB to process 99.3M MTA fare records. GitHub Actions refreshes the data and publishes forecasts twice a week.</li>
+<li>In a retrospective test with a simulated 14-day reporting delay, XGBoost adjusted a rolling average and reduced mean absolute error by 9.0% versus a seasonal median.</li></ul>
 <a class="button out" href="https://rayzhou.me/mta-congestion/dashboard/">Open dashboard</a>
-<div class="links"><a href="https://github.com/zhou-ray/mta-congestion/blob/main/results/network/README.md">Technical guide</a><a href="https://github.com/zhou-ray/mta-congestion">Code</a><a href="https://github.com/zhou-ray/mta-congestion/releases">Model &amp; archives</a></div>
+<div class="links"><a href="https://github.com/zhou-ray/mta-congestion/blob/main/CASE_STUDY.md">Case study</a><a href="https://rayzhou.me/mta-congestion/performance/">Model performance</a><a href="https://github.com/zhou-ray/mta-congestion">Code</a><a href="https://github.com/zhou-ray/mta-congestion/releases">Model &amp; archives</a></div>
 </div></article>
 </section>
 <section id="twin-telepathy">
