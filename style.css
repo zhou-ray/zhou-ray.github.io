@@ -56,16 +56,16 @@ small{display:block;margin:22px 0 9px;font-size:11px}
 @media(max-width:690px){.intro p{font-size:clamp(17px,5.1vw,22px);text-wrap:wrap}.intro span:last-of-type{display:block;height:0;overflow:hidden}}
 @media print{.resume h2{margin-top:16px}.resume p{margin:8px 0}.resume ul{margin-bottom:12px}}
 
-.twin{align-items:center;margin-bottom:clamp(52px,6vw,90px)}
-.twin small{margin-top:0}
-.twin .shot{aspect-ratio:64/35}
+.cabinet{align-items:center}
+.cabinet .shot{aspect-ratio:13/10}
+#twin-telepathy{scroll-margin-top:32px}
 .resume p,.resume li{font:16px/1.55 Arial,sans-serif;color:#303830}
 .resume p{margin:10px 0 16px}
 .resume h3{margin-top:26px;line-height:1.2;letter-spacing:-.025em}
 .resume h2+h3{margin-top:0}
 .resume strong{color:#182e24}
 .resume h3:target{scroll-margin-top:32px;color:var(--green)}
-@media(max-width:690px){.twin{gap:22px}}
+@media(max-width:690px){.cabinet{gap:22px}}
 @media print{
  .resume p,.resume li,.resume a{font:10pt/1.32 Arial,sans-serif}
  .resume h2,.resume h3,.resume p:has(strong),.resume h3+p{break-after:avoid}
@@ -95,7 +95,20 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px}
 
 .photo{display:block;cursor:zoom-in}
 
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:2vw;align-items:center}
+/* Equal-height rows, preserving the full frame. The single image beside
+   a stack also accounts for the gap between the two stacked images. */
+.gallery{--gutter:10px;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gutter)}
+.photo-row,.photo-stack{display:flex;gap:var(--gutter)}
+.photo-row>*{flex:var(--r) 1 0;min-width:0}
+.photo-stack{flex-direction:column}
+.photo-row:has(.photo-stack)>.photo{flex-basis:calc(var(--gutter) * var(--r))}
+@media(max-width:680px){
+ .gallery{--gutter:6px}
+ .photo-row.split{flex-direction:column}
+ .photo-row.split>*{flex:none!important}
+ .split .photo-stack{flex-direction:row}
+ .split .photo-stack .photo{flex:var(--r) 1 0;min-width:0}
+}
 #viewer{position:fixed;margin:0;border:0;background:#151614;color:white;width:100%;height:100dvh;max-width:none;max-height:none;padding:0 3vw}
 #viewer[open]{display:grid;grid-template-rows:60px minmax(0,1fr) 70px}
 #viewer img{height:100%;object-fit:contain;touch-action:pan-y pinch-zoom}
@@ -104,35 +117,15 @@ nav [aria-current]{text-decoration:underline;text-underline-offset:5px}
 #viewer .close{justify-self:end;font-size:16px}
 #viewer button:hover{color:#b8d8bf}
 html:has(dialog[open]){overflow:hidden}
-@media(max-width:800px){.gallery{grid-template-columns:1fr;gap:24px}}
+
 h1 time,h3 time{font:normal .55em Georgia,serif;letter-spacing:0;color:#526458}
-.album-covers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media(min-width:681px){
- .album-covers a[href="kansai.html"]{grid-row:span 2;position:relative}
- .album-covers a[href="kansai.html"] img{position:absolute;inset:0;height:100%;object-position:center}
-}
-@media(max-width:680px){
- .album-covers{grid-template-columns:1fr}
- .album-covers .photo img{aspect-ratio:auto}
-}
 .album-covers .photo{margin:0}
-@media(min-width:801px){
- .wildlife{grid-template-columns:1fr 1.1fr}
- .wildlife .photo:first-child{grid-row:span 2}
-}
 .album-title{margin-top:clamp(32px,4vw,55px)}
 .album-intro{max-width:52ch;margin:16px 0 clamp(28px,4vw,50px);font-size:clamp(18px,1.6vw,23px);text-wrap:pretty}
 
 .album-title b[lang]{letter-spacing:0}
-.brownie{grid-template-columns:1fr;gap:10px;padding-bottom:32px}
-.album-intro:has(+ .brownie){margin-bottom:22px}
-.brownie .pair{display:grid;grid-template-columns:1fr 1fr;gap:inherit;align-items:center}
-.brownie .pair:nth-child(2){grid-template-columns:1.97585fr 1fr}
-.brownie .pair:nth-child(3){grid-template-columns:1fr 1.97585fr}
-@media(max-width:800px){.brownie .pair{display:contents}}
-
 .album-covers .photo{cursor:pointer}
-.album-covers img{aspect-ratio:1.5;object-fit:cover}
+
 @media(max-width:800px){.work-title{font-size:clamp(39px,11vw,64px)}}
 .work-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:clamp(32px,4vw,55px) 0 32px}
 .work-heading .work-title{margin:0}
@@ -142,21 +135,7 @@ footer{flex-wrap:wrap;gap:16px}
 footer div{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 @media(min-width:951px){.projects{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5vw}.projects h3{font-size:27px}}
 @media(min-width:691px) and (max-width:950px){.projects article:last-child{grid-column:1/-1;max-width:60%;justify-self:center}}
-.paired{grid-template-columns:1fr;gap:10px;padding-bottom:32px}
-.photo-row{display:flex;gap:10px}
-.photo-row .photo{flex:var(--ratio) 1 0;min-width:0}
-@media(max-width:800px){.photo-row{display:contents}}
-
 .cities{font-size:clamp(32px,9.4vw,106px)}
-.kansai{gap:10px;padding-bottom:32px}
-.album-covers a[href="kansai.html"] img{object-position:center 78%}
-@media(min-width:801px){
- .kansai{grid-template-columns:repeat(6,minmax(0,1fr))}
- .kansai .photo{grid-column:span 3}
- .kansai .photo:nth-child(n+4){grid-column:span 2}
- .kansai .photo:first-child{grid-row:span 2;justify-self:center;width:calc(91.25% + 6.75px)}
-}
-
 /* Curated photographs and project previews */
 .personal{display:grid;grid-template-columns: .85fr 1.15fr;grid-template-rows:1fr auto;column-gap:6%;padding:clamp(36px,5vw,74px) 0}
 .introduction{align-self:center}
@@ -205,7 +184,7 @@ footer div{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
  .album-head .cities{font-size:clamp(42px,5vw,66px)}
  .album-head .album-intro{margin:0;text-wrap:pretty}
  .album-head:has(+ .brownie){align-items:center;grid-template-columns:.75fr 1.25fr}
- .twin .shot{order:2}
+ .cabinet .shot{order:2}
  .projects article:nth-child(2){padding-top:42px}
 }
 
@@ -219,16 +198,8 @@ footer div{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
  .gallery .photo:hover{transform:translateY(-2px)}
  @supports (animation-timeline:view()){
   @keyframes settle{from{transform:translateY(15px)}to{transform:none}}
-  .photo-row,.pair,.gallery>.photo,.projects article,.feature,.twin{animation:settle linear both;animation-timeline:view();animation-range:entry 0% entry 25%}
+  .photo-row,.projects article,.feature,.cabinet{animation:settle linear both;animation-timeline:view();animation-range:entry 0% entry 25%}
  }
-}
-
-.seoul{gap:10px}
-@media(min-width:801px){
- .seoul{grid-template-columns:1.1389fr 1fr;align-items:start}
- .seoul .photo:last-child{grid-area:1/2/3/3}
- .seoul .photo:not(:last-child){width:calc(100% - 7.55px)}
- .seoul .photo:nth-child(2){grid-column:1}
 }
 
 .work-title:has(+ .album-intro){margin-bottom:0}
@@ -245,3 +216,24 @@ footer div{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .portfolio section[id]{scroll-margin-top:32px}
 .portfolio .projects p{font-size:18px;text-wrap:pretty}
 @media(max-width:690px){.portfolio .projects{gap:48px}.portfolio .projects small{margin-top:16px}}
+
+/* Album covers can be grouped in pairs, triptychs or single panoramas. */
+.album-covers,.spread{display:grid;gap:10px}
+.spread{grid-template-columns:57fr 43fr;aspect-ratio:2.88}
+.spread .photo{position:relative;min-width:0}
+.spread img{position:absolute;inset:0;height:100%;object-fit:cover}
+.wide-right{grid-template-columns:42fr 58fr}
+.panorama{grid-template-columns:1fr;aspect-ratio:2.35}
+.portrait-left,.portrait-right,.lead-left{grid-template-rows:1fr 1fr;aspect-ratio:1.45}
+.portrait-left{grid-template-columns:36fr 64fr}
+.portrait-right{grid-template-columns:64fr 36fr}
+.lead-left{grid-template-columns:62fr 38fr;aspect-ratio:1.86}
+.portrait-left a:first-child,.lead-left a:first-child{grid-row:span 2}
+.portrait-right a:nth-child(2){grid-area:1/2/3/3}
+.spread a[href="barcelona.html"] img{object-position:center bottom}
+@media(max-width:680px){
+ .album-covers,.spread{gap:6px}
+ .spread{aspect-ratio:2.1}
+ .panorama{aspect-ratio:1.6}
+ .portrait-left,.portrait-right,.lead-left{aspect-ratio:1.2}
+}
